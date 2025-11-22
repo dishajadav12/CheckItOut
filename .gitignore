@@ -1,0 +1,19 @@
+# Node
+node_modules/
+*.log
+.env
+.env.*
+
+# Next.js
+web/.next/
+web/out/
+web/.vercel/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.python-version
+
+# OS
+.DS_Store
